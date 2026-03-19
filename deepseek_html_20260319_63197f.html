@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos violencia de género · Santa Fe · Gálvez</title>
+    <style>
+        /* MISMO ESTILO QUE ANTES - TODO VIOLETA */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #4b0082;
+            color: #ffffff;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 1100px;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(2px);
+            border-radius: 32px;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.5rem;
+            border-left: 8px solid #e0b0ff;
+            padding-left: 1.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .subtitulo {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            color: #e0b0ff;
+            font-weight: 300;
+            padding-left: 2.3rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: 500;
+            margin: 2.5rem 0 1rem 0;
+            border-bottom: 2px solid #b87ced;
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+
+        .destacado-numeros {
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 48px;
+            padding: 2rem 2.5rem;
+            margin: 2rem 0 2.5rem 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 2rem;
+            border: 1px solid #c49cf0;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .numero-item {
+            text-align: center;
+            flex: 1 1 200px;
+        }
+
+        .numero-label {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #d7b8ff;
+            margin-bottom: 0.5rem;
+        }
+
+        .numero-telefono {
+            font-size: 2.8rem;
+            font-weight: 700;
+            background: #ffffff;
+            color: #4b0082;
+            padding: 0.4rem 1rem;
+            border-radius: 60px;
+            display: inline-block;
+            box-shadow: 0 4px 0 #2e003e;
+            line-height: 1.2;
+            margin-top: 0.3rem;
+            border: 2px solid white;
+        }
+
+        .numero-detalle {
+            margin-top: 0.8rem;
+            font-size: 0.95rem;
+            color: #efdbff;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 2.5rem 0;
+        }
+
+        .card {
+            background: rgba(20, 0, 30, 0.5);
+            border-radius: 28px;
+            padding: 1.8rem 1.5rem;
+            backdrop-filter: blur(6px);
+            border: 1px solid #b180df;
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            background: rgba(40, 0, 50, 0.6);
+            border-color: #e2b6ff;
+        }
+
+        .card h3 {
+            font-size: 1.7rem;
+            font-weight: 500;
+            margin-bottom: 1.2rem;
+            color: #f0d3ff;
+        }
+
+        .card p, .card ul {
+            font-size: 1.05rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .card li {
+            margin-bottom: 0.6rem;
+            padding-left: 1.8rem;
+            position: relative;
+        }
+
+        .card li::before {
+            content: "✦";
+            color: #d8a9ff;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .recursos-lista {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 24px;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-left: 6px solid #b77ef0;
+        }
+
+        .recursos-lista p {
+            margin: 1rem 0;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .icono {
+            font-size: 1.6rem;
+            filter: drop-shadow(2px 2px 2px black);
+        }
+
+        .ficha-local {
+            background: linear-gradient(145deg, #3a0066, #2c004c);
+            border-radius: 40px;
+            padding: 2rem 2.5rem;
+            margin: 2rem 0 2.5rem 0;
+            border: 2px solid #c79bff;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+        }
+        .ficha-local h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: #f5daff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .ficha-local h3::before {
+            content: "📍";
+            font-size: 2rem;
+        }
+        .contacto-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem 2.5rem;
+            justify-content: flex-start;
+        }
+        .contacto-item {
+            background: rgba(255,255,255,0.07);
+            border-radius: 30px;
+            padding: 1rem 1.8rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border: 1px solid #b070f0;
+            font-size: 1.2rem;
+            backdrop-filter: blur(4px);
+        }
+        .contacto-item .icono-local {
+            font-size: 2rem;
+        }
+        .contacto-item a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px dotted #d9b0ff;
+        }
+        .contacto-item a:hover {
+            border-bottom: 2px solid white;
+        }
+
+        .footer {
+            margin-top: 3rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #cdb0ec;
+            border-top: 1px dashed #a06cd5;
+            padding-top: 2rem;
+        }
+
+        .footer a {
+            color: #f0d3ff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .numero-telefono { font-size: 2rem; }
+            .container { padding: 1.5rem; }
+            .contacto-item { font-size: 1rem; padding: 0.8rem 1.2rem; }
+        }
+
+        .ribbon {
+            width: 100%;
+            height: 6px;
+            background: linear-gradient(90deg, #b77ef0, #e2b6ff, #b77ef0);
+            margin: 2rem 0 0.5rem 0;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🟣 Información sobre violencia de género</h1>
+        <div class="subtitulo">Provincia de Santa Fe · Argentina · Recursos y asistencia</div>
+
+        <!-- Números de atención destacados -->
+        <div class="destacado-numeros">
+            <div class="numero-item">
+                <div class="numero-label">Nacional · Gratuito</div>
+                <div class="numero-telefono">144</div>
+                <div class="numero-detalle">Atención 24/7, confidencial. También por WhatsApp y chat web.</div>
+            </div>
+            <div class="numero-item">
+                <div class="numero-label">Emergencias</div>
+                <div class="numero-telefono">911</div>
+                <div class="numero-detalle">Policía o asistencia inmediata. Podés pedir una comisaría especializada.</div>
+            </div>
+            <div class="numero-item">
+                <div class="numero-label">Santa Fe · Provincial</div>
+                <div class="numero-telefono">0800-444-0428</div>
+                <div class="numero-detalle">Línea de atención a víctimas de violencia de género (provincia).</div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN GÁLVEZ -->
+        <div class="ficha-local">
+            <h3>Ciudad de Gálvez · Contacto directo</h3>
+            <div class="contacto-grid">
+                <div class="contacto-item">
+                    <span class="icono-local">📱</span>
+                    <span><strong>WhatsApp:</strong> <a href="https://wa.me/5403404525945" target="_blank">3404 525945</a></span>
+                </div>
+                <div class="contacto-item">
+                    <span class="icono-local">📍</span>
+                    <span><strong>Dirección:</strong> Calle Linieres 1470 DTC, Ciudad de Gálvez</span>
+                </div>
+                <div class="contacto-item">
+                    <span class="icono-local">📞</span>
+                    <span><strong>Teléfono fijo:</strong> <a href="tel:+543404431747">03404 431747</a></span>
+                </div>
+                <div class="contacto-item">
+                    <span class="icono-local">✉️</span>
+                    <span><strong>Correo:</strong> <a href="mailto:equipoviolenciagalvez@gmail.com">equipoviolenciagalvez@gmail.com</a></span>
+                </div>
+            </div>
+            <p style="margin-top: 1.8rem; color: #e4c7ff; font-style: italic;">Equipo local de atención y contención en situaciones de violencia de género. Podés comunicarte de manera confidencial.</p>
+        </div>
+
+        <!-- ¿Qué es la violencia de género? -->
+        <h2>🔍 ¿Qué es la violencia de género?</h2>
+        <p style="font-size: 1.2rem; margin-bottom: 1.5rem;">Es toda conducta, acción u omisión que, basada en una relación desigual de poder, cause daño físico, psicológico, sexual, económico o simbólico a una persona por su género. Afecta principalmente a mujeres y personas LGBTI+.</p>
+
+        <!-- Tipos de violencia -->
+        <div class="cards-grid">
+            <div class="card">
+                <h3>Física</h3>
+                <p>Golpes, empujones, lesiones, uso de armas, cualquier daño al cuerpo o la salud.</p>
+            </div>
+            <div class="card">
+                <h3>Psicológica</h3>
+                <p>Humillaciones, amenazas, control, aislamiento, desvalorización, hostigamiento.</p>
+            </div>
+            <div class="card">
+                <h3>Sexual</h3>
+                <p>Imposición de actos sexuales no consentidos, abuso, explotación, acoso.</p>
+            </div>
+            <div class="card">
+                <h3>Económica</h3>
+                <p>Control de ingresos, impedir trabajar, destruir bienes, negar recursos básicos.</p>
+            </div>
+            <div class="card">
+                <h3>Simbólica</h3>
+                <p>Mensajes sociales o culturales que perpetúan la desigualdad (publicidad, lenguaje, estereotipos).</p>
+            </div>
+            <div class="card">
+                <h3>Ambiental</h3>
+                <p>Dañar objetos personales, mascotas, o el espacio de la persona como forma de amedrentar.</p>
+            </div>
+        </div>
+
+        <!-- Derechos y recursos -->
+        <h2>⚖️ Tus derechos en Santa Fe</h2>
+        <div class="recursos-lista">
+            <p><span class="icono">📞</span> <strong>Llamar al 144:</strong> asesoramiento legal, contención psicológica y acompañamiento. Funciona en toda la provincia.</p>
+            <p><span class="icono">🏛️</span> <strong>Denuncia formal:</strong> podés hacerla en cualquier comisaría (por ley deben tomarla), en las <strong>Comisarías de la Mujer</strong> o en los <strong>Centros Territoriales de Denuncia</strong> (CTD).</p>
+            <p><span class="icono">🆘</span> <strong>Medidas de protección:</strong> podés solicitar ante un juzgado: prohibición de acercamiento, exclusión del hogar, botón antipánico, teléfono celular para víctimas (programa "Botón de Alerta" en Santa Fe).</p>
+            <p><span class="icono">🏥</span> <strong>Atención integral:</strong> hospitales públicos tienen equipos interdisciplinarios. En Rosario, por ejemplo, el Hospital Roque Sáenz Peña cuenta con área de violencia de género.</p>
+        </div>
+
+        <!-- Números de refuerzo -->
+        <h2>📍 Recursos locales · Santa Fe</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; margin: 2rem 0;">
+            <div style="background: #3c0066; padding: 1rem 2rem; border-radius: 40px; font-weight: bold; border: 1px solid #ca9eff;">
+                🟣 0800-444-0428 (Provincia)
+            </div>
+            <div style="background: #3c0066; padding: 1rem 2rem; border-radius: 40px; font-weight: bold; border: 1px solid #ca9eff;">
+                🟣 144 (Nacional)
+            </div>
+            <div style="background: #3c0066; padding: 1rem 2rem; border-radius: 40px; font-weight: bold; border: 1px solid #ca9eff;">
+                🟣 911 (Emergencias)
+            </div>
+        </div>
+
+        <p style="margin-bottom: 2rem;">También podés acercarte a la <strong>Subsecretaría de Políticas de Género de Santa Fe</strong> (San Martín 1649, Santa Fe capital) o a las áreas municipales de la mujer en Rosario, Rafaela, Venado Tuerto, etc.</p>
+
+        <!-- Consejos de seguridad -->
+        <h2>🧷 Si estás en situación de violencia</h2>
+        <ul style="background: rgba(255,255,255,0.07); padding: 2rem 2rem 2rem 3rem; border-radius: 28px; list-style-type: '✔️ '; line-height: 2; font-size: 1.1rem;">
+            <li>Si hay peligro inmediato, llamá al <strong>911</strong> o salí del lugar si podés.</li>
+            <li>Conservá un teléfono con saldo y contactos de emergencia.</li>
+            <li>Tratá de juntar documentos personales, dinero y pertenencias esenciales en un lugar accesible por si tenés que irte rápido.</li>
+            <li>Contale a una persona de confianza lo que está pasando.</li>
+            <li>Las llamadas al 144 no aparecen en la factura telefónica, pero si tenés miedo, podés pedir que te comuniquen desde un teléfono público o de un local.</li>
+            <li>Podés solicitar una orden de protección aunque no hayas hecho la denuncia penal.</li>
+        </ul>
+
+        <!-- Línea 144 -->
+        <div style="margin: 2.5rem 0; padding: 1rem; background: #2e0047; border-radius: 18px; border-left: 10px solid #e9c5ff;">
+            <p style="font-size: 1.2rem;">📌 <strong>Línea 144:</strong> atención gratuita y nacional. También podés contactarlos por mail a <a href="mailto:linea144@mingeneros.gob.ar" style="color:#f3d5ff;">linea144@mingeneros.gob.ar</a> o por WhatsApp al <strong>+54 9 11 2771-6463</strong>. En la provincia de Santa Fe, además, está disponible la línea provincial <strong>0800-444-0428</strong>.</p>
+        </div>
+
+        <div class="ribbon"></div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>🇦🇷 Información actualizada a marzo de 2025 · Secretaría de Igualdad y Género de Santa Fe · Ministerio de las Mujeres, Géneros y Diversidad de la Nación.</p>
+            <p>Los números de teléfono son verificados, pero siempre podés confirmar en <a href="https://www.santafe.gob.ar" target="_blank">santafe.gob.ar</a> o <a href="https://www.argentina.gob.ar/generos" target="_blank">argentina.gob.ar/generos</a>.</p>
+            <p style="margin-top: 1.5rem;">💜 Si estás atravesando una situación de violencia, no estás sola. Pedí ayuda.</p>
+        </div>
+    </div>
+</body>
+</html>
